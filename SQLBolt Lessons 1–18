@@ -1,0 +1,13 @@
+### SQL Fundamentals — Completed (SQLBolt Lessons 1–18)
+**Date:** December 9, 2026  
+**Status:** Completed (`Lesson X: To infinity and beyond!`)
+
+#### Core Competencies Covered
+- **Data Retrieval & Filtering:** `SELECT`, `WHERE` (`IN`, `BETWEEN`, `LIKE`), `DISTINCT`, `ORDER BY`, `LIMIT` / `OFFSET`
+- **Relational Joins & Null Handling:** `INNER JOIN`, `LEFT` / `RIGHT` / `FULL OUTER JOIN`, `IS NULL` / `IS NOT NULL`
+- **Expressions & Aggregations:** Calculated fields, `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING`, and SQL query execution order
+- **Data Manipulation (DML):** `INSERT INTO`, `UPDATE ... SET ... WHERE`, `DELETE FROM ... WHERE`
+- **Schema Design & DDL:** `CREATE TABLE IF NOT EXISTS`, data types (`INTEGER`, `REAL`/`FLOAT`, `TEXT`, `BLOB`), constraints (`PRIMARY KEY`, `UNIQUE`, `NOT NULL`, `DEFAULT`, `FOREIGN KEY`), `ALTER TABLE` (`ADD`, `DROP`, `RENAME`), and `DROP TABLE`
+
+#### Next Step
+Applying relational SQL directly to spatial databases in **PostgreSQL / PostGIS** (spatial types, SRID transformations, spatial joins, and topological overlays).
